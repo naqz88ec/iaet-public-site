@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="IAET (Islam and End Times) — we are living in the end times. Anchor your faith in verified, graded sources and protect yourself and your family from the trials (fitan) to come.">
+<title>IAET · Islam &amp; End Times — Prepare with Light, Not Fear</title>
+<style>
+:root{
+  --bg:#E9DECE; --sand:#E6CDA9; --rust:#722A07; --brown:#6C3C0C; --ink:#291602;
+  --card:#F4ECDF; --line:rgba(108,60,12,.16); --line2:rgba(108,60,12,.30);
+  --serif:Georgia,'Iowan Old Style','Times New Roman',serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  --arab:'Amiri','Scheherazade New','Traditional Arabic','Geeza Pro','Al Bayan',serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{overflow-x:clip}
+body{
+  font-family:var(--sans);color:var(--ink);background:var(--bg);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%236C3C0C' stroke-opacity='0.07' stroke-width='1'%3E%3Crect x='24' y='24' width='36' height='36'/%3E%3Crect x='24' y='24' width='36' height='36' transform='rotate(45 42 42)'/%3E%3Ccircle cx='42' cy='42' r='6'/%3E%3C/g%3E%3C/svg%3E");
+  line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+a{color:var(--rust)}
+::selection{background:var(--sand);color:var(--ink)}
+
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(233,222,206,.92);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand .logo{width:34px;height:34px;flex:0 0 auto}
+.brand b{font-family:var(--serif);font-size:1.12rem;letter-spacing:.04em}
+.brand small{display:block;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brown);margin-top:-2px}
+.nav{display:flex;gap:4px;align-items:center}
+.nav a.nl{
+  text-decoration:none;color:var(--ink);font-size:.86rem;padding:7px 11px;border-radius:8px;
+  opacity:.8;transition:.2s;
+}
+.nav a.nl:hover{background:rgba(108,60,12,.08);opacity:1}
+.btn{
+  display:inline-block;text-decoration:none;font-weight:600;border-radius:11px;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s;border:1.5px solid transparent;
+}
+.btn:active{transform:scale(.97)}
+.btn-p{background:var(--rust);color:#F6EFE3;padding:10px 20px;font-size:.92rem;box-shadow:0 2px 0 rgba(41,22,2,.25)}
+.btn-p:hover{background:var(--brown);transform:translateY(-2px);box-shadow:0 6px 18px rgba(114,42,7,.28)}
+.btn-g{border-color:var(--line2);color:var(--brown);padding:10px 20px;font-size:.92rem;background:transparent}
+.btn-g:hover{background:rgba(108,60,12,.07);transform:translateY(-2px)}
+.btn-xl{font-size:1.06rem;padding:15px 34px;border-radius:13px}
+@media(max-width:760px){.nav a.nl{display:none}}
+.pnav{
+  position:sticky;top:0;z-index:60;display:flex;gap:7px;overflow-x:auto;
+  padding:9px 18px;background:rgba(233,222,206,.96);backdrop-filter:blur(9px);
+  border-bottom:1px solid var(--line2);scrollbar-width:none;
+}
+.pnav::-webkit-scrollbar{display:none}
+.pnav a{
+  flex:1 0 auto;text-align:center;white-space:nowrap;text-decoration:none;
+  font-size:.74rem;font-weight:800;letter-spacing:.3px;color:#6C3C0C;
+  background:var(--card);border:1px solid var(--line2);border-radius:999px;
+  padding:6px 12px;transition:.2s;
+}
+.pnav a:hover{background:#722A07;color:#F7EBD7;border-color:#722A07}
+@media(max-width:760px){.pnav{padding:8px 12px}.pnav a{font-size:.7rem;padding:5px 10px}}
+/* google play badge */
+.gpbadge{display:inline-flex;align-items:center;gap:11px;background:#0b0b0b;color:#fff;border-radius:11px;padding:10px 18px;text-decoration:none;box-shadow:0 10px 26px rgba(41,22,2,.22)}
+.gpbadge small{display:block;font-size:.58rem;letter-spacing:1.6px;color:#cfcfcf;font-weight:800;text-transform:uppercase}
+.gpbadge b{display:block;font-size:1.12rem;line-height:1.15;font-weight:800}
+.gpbadge:hover{transform:translateY(-1px)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:74px 0 46px}
+.hero .arab-wm{
+  position:absolute;right:0;top:18px;max-width:100%;overflow:hidden;font-family:var(--arab);direction:rtl;
+  font-size:clamp(3rem,9vw,6.4rem);color:rgba(108,60,12,.08);white-space:nowrap;pointer-events:none;user-select:none;
+}
+.kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--brown);font-weight:700;margin-bottom:18px;
+}
+.kicker::before,.kicker::after{content:"";width:26px;height:1.5px;background:var(--line2)}
+h1{
+  font-family:var(--serif);font-size:clamp(2.2rem,5.6vw,3.7rem);line-height:1.12;font-weight:700;
+  max-width:15ch;margin-bottom:20px;
+}
+h1 em{font-style:normal;color:var(--rust);position:relative;white-space:nowrap}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:4px;height:9px;background:var(--sand);z-index:-1;border-radius:3px;
+}
+.lede{font-size:1.06rem;max-width:60ch;color:#43301a;margin-bottom:26px}
+.lede b{color:var(--ink)}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{
+  font-size:.74rem;font-weight:600;color:var(--brown);background:rgba(230,205,169,.45);
+  border:1px solid var(--line);border-radius:999px;padding:5px 13px;
+}
+.chip svg{vertical-align:-2px;margin-right:5px}
+
+/* ---------- marquee ---------- */
+.mq{
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  background:rgba(41,22,2,.94);color:#E9DECE;overflow:hidden;position:relative;padding:11px 0;
+}
+.mq .label{
+  position:absolute;left:0;top:0;bottom:0;z-index:2;display:flex;align-items:center;gap:8px;
+  padding:0 46px 0 22px;background:linear-gradient(90deg,#291602 70%,transparent);
+  font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--sand);white-space:nowrap;
+}
+.mq-track{display:flex;gap:44px;width:max-content;animation:mq 46s linear infinite;padding-left:22px}
+.mq:hover .mq-track{animation-play-state:paused}
+.mq-track span{font-size:.9rem;white-space:nowrap;opacity:.92}
+.mq-track span i{font-style:normal;color:var(--sand);margin-right:8px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+section{padding:64px 0}
+.sec-head{margin-bottom:34px}
+.sec-head .kicker{margin-bottom:10px}
+h2{font-family:var(--serif);font-size:clamp(1.6rem,3.4vw,2.25rem);line-height:1.2}
+.sec-head p{color:#43301a;max-width:62ch;margin-top:10px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:900px){.grid3{grid-template-columns:1fr 1fr}.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid3,.grid4{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:15px;padding:22px;
+  transition:transform .2s,box-shadow .2s,border-color .2s;position:relative;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(41,22,2,.12);border-color:var(--line2)}
+.card .ic{
+  width:42px;height:42px;border-radius:11px;background:rgba(114,42,7,.09);color:var(--rust);
+  display:flex;align-items:center;justify-content:center;margin-bottom:14px;
+}
+.card h3{font-family:var(--serif);font-size:1.08rem;margin-bottom:8px}
+.card p{font-size:.88rem;color:#4a3620}
+.cite{
+  display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:.72rem;font-weight:700;
+  letter-spacing:.05em;color:var(--brown);background:rgba(230,205,169,.5);
+  border:1px solid var(--line);padding:4px 11px;border-radius:999px;
+}
+.grade{
+  display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.12em;padding:2.5px 9px;
+  border-radius:6px;vertical-align:2px;margin-left:6px;
+}
+.g-s{background:var(--rust);color:#F6EFE3}
+
+/* hadith cards */
+.hadith{
+  background:linear-gradient(160deg,#F4ECDF,#EFE3CF);border:1px solid var(--line);border-left:4px solid var(--rust);
+  border-radius:15px;padding:24px;
+}
+.hadith .q{font-family:var(--serif);font-size:1.02rem;line-height:1.55;color:var(--ink)}
+.hadith .q::before{content:"“";color:var(--rust);font-size:1.6rem;line-height:0;margin-right:2px}
+.hadith .src{margin-top:14px;font-size:.78rem;color:var(--brown);font-weight:600;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+
+/* fitnah band */
+.band{
+  background:#291602;color:#E9DECE;border-radius:20px;padding:44px 38px;position:relative;overflow:hidden;
+}
+.band::before{
+  content:"";position:absolute;inset:0;opacity:.5;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%23E6CDA9' stroke-opacity='0.09' stroke-width='1'%3E%3Crect x='24' y='24' width='36' height='36'/%3E%3Crect x='24' y='24' width='36' height='36' transform='rotate(45 42 42)'/%3E%3Ccircle cx='42' cy='42' r='6'/%3E%3C/g%3E%3C/svg%3E");
+}
+.band>*{position:relative}
+.band .kicker{color:var(--sand)}
+.band .kicker::before,.band .kicker::after{background:rgba(230,205,169,.4)}
+.band h2{color:#F4ECDF}
+.band .def{font-size:1.05rem;max-width:64ch;color:#D9C8B2;margin-top:12px}
+.band .def b{color:#F4ECDF}
+.ayah{
+  margin-top:26px;background:rgba(233,222,206,.06);border:1px solid rgba(230,205,169,.25);
+  border-radius:14px;padding:22px 24px;display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap;
+}
+.ayah .ar{font-family:var(--arab);direction:rtl;font-size:1.5rem;line-height:2;color:var(--sand);flex:0 1 auto}
+.ayah .en{flex:1 1 300px;font-size:.94rem;color:#D9C8B2}
+.ayah .en b{color:#F4ECDF}
+
+/* pillars */
+.pillar .ic{background:rgba(114,42,7,.12)}
+.pillar .num{
+  position:absolute;top:16px;right:18px;font-family:var(--serif);font-size:2rem;
+  color:rgba(108,60,12,.14);font-weight:700;
+}
+
+/* modules */
+.mod{
+  background:var(--card);border:1px solid var(--line);border-radius:13px;padding:16px 18px;
+  display:flex;gap:13px;align-items:flex-start;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.mod:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(41,22,2,.12);border-color:var(--line2)}
+.mod .n{
+  flex:0 0 auto;width:34px;height:34px;border-radius:9px;background:var(--rust);color:#F6EFE3;
+  font-family:var(--serif);font-weight:700;font-size:.95rem;display:flex;align-items:center;justify-content:center;
+}
+.mod b{font-size:.92rem;display:block;margin-bottom:2px}
+.mod p{font-size:.8rem;color:#4a3620;line-height:1.45}
+
+/* download */
+.dl{
+  background:linear-gradient(150deg,var(--rust),var(--brown));color:#F6EFE3;border-radius:22px;
+  padding:52px 40px;text-align:center;position:relative;overflow:hidden;
+}
+.dl::before{
+  content:"";position:absolute;inset:0;opacity:.55;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%23E9DECE' stroke-opacity='0.08' stroke-width='1'%3E%3Crect x='24' y='24' width='36' height='36'/%3E%3Crect x='24' y='24' width='36' height='36' transform='rotate(45 42 42)'/%3E%3Ccircle cx='42' cy='42' r='6'/%3E%3C/g%3E%3C/svg%3E");
+}
+.dl>*{position:relative}
+.dl h2{color:#FBF6EC;margin-bottom:10px}
+.dl .sub{color:rgba(246,239,227,.85);max-width:52ch;margin:0 auto 26px}
+.dl .btn-p{background:#F6EFE3;color:var(--rust)}
+.dl .btn-p:hover{background:#fff;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.dl .note{font-size:.78rem;color:rgba(246,239,227,.7);margin-top:14px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:34px auto 0;max-width:760px;text-align:left}
+@media(max-width:700px){.steps{grid-template-columns:1fr}}
+.step{
+  background:rgba(233,222,206,.1);border:1px solid rgba(246,239,227,.25);border-radius:13px;padding:16px 18px;
+  font-size:.86rem;color:#F0E6D6;
+}
+.step b{display:block;color:#FBF6EC;margin-bottom:4px;font-size:.9rem}
+.step .snum{
+  width:26px;height:26px;border-radius:50%;background:var(--sand);color:var(--rust);font-weight:800;
+  font-size:.8rem;display:flex;align-items:center;justify-content:center;margin-bottom:9px;
+}
+.perks{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:26px}
+.perks .chip{background:rgba(233,222,206,.12);border-color:rgba(246,239,227,.3);color:#F0E6D6}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:40px 0 46px;margin-top:20px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot .fl{max-width:52ch}
+.foot h4{font-family:var(--serif);font-size:1.05rem;margin-bottom:8px;display:flex;gap:9px;align-items:center}
+.foot p{font-size:.8rem;color:#4a3620;line-height:1.6}
+.foot .fr{text-align:right}
+.foot .fr .ar{font-family:var(--arab);direction:rtl;font-size:1.3rem;color:var(--brown)}
+.foot .fr small{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brown);font-weight:700}
+.fineline{margin-top:26px;padding-top:18px;border-top:1px dashed var(--line);font-size:.75rem;color:#6b573e;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+.divider{display:flex;align-items:center;gap:14px;color:var(--line2);margin:0 auto;max-width:1060px;padding:0 22px}
+.divider::before,.divider::after{content:"";height:1px;background:var(--line);flex:1}
+.sharebox{display:flex;gap:20px;flex-wrap:wrap;justify-content:center;align-items:stretch;margin-top:26px;text-align:left}
+.share-qr,.share-links{background:rgba(246,239,227,.07);border:1px solid rgba(246,239,227,.22);border-radius:16px;padding:18px 16px;flex:1 1 240px;max-width:340px}
+.share-qr svg{width:150px;height:150px;background:#F6EFE3;border-radius:12px;padding:8px;display:block;margin:0 auto 10px}
+.share-qr b,.share-links b{display:block;font-size:1rem;margin-bottom:6px}
+.share-qr p,.share-links p{font-size:.8rem;opacity:.85;line-height:1.5}
+.sharebtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.sbtn{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:9px 16px;font-weight:800;font-size:.85rem;text-decoration:none;color:#F6EFE3;border:1.5px solid rgba(246,239,227,.4);transition:transform .15s}
+.sbtn:hover{transform:translateY(-2px)}
+.sbtn.wa{background:#1faa53}
+.sbtn.tg{background:#229ED9}
+.sbtn.cp{background:transparent;cursor:pointer}
+html{-webkit-tap-highlight-color:transparent}
+body{touch-action:manipulation}
+</style>
+<meta name="keywords" content="Islam, end times, Dajjal, Mahdi, signs of the hour, fitnah, hijrah, preparedness, verified hadith, graded hadith, Islamic app">
+<meta name="theme-color" content="#722A07">
+<link rel="canonical" href="https://islamandendtimes.com/">
+<meta property="og:site_name" content="IAET · Islam &amp; End Times">
+<meta property="og:url" content="https://islamandendtimes.com/">
+<meta property="og:title" content="IAET — Prepare with Light, Not Fear">
+<meta property="og:description" content="A verified-sources companion for the end times: graded narrations, the Seven Pillars of readiness, prayer times, history and family protection — free on Google Play.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://islamandendtimes.com/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="IAET — Islam &amp; End Times app preview">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IAET — Prepare with Light, Not Fear">
+<meta name="twitter:description" content="Verified, graded end-times knowledge — free on Google Play.">
+<meta name="twitter:image" content="https://islamandendtimes.com/og-cover.png">
+
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">
+      <svg class="logo" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <rect x="9" y="9" width="22" height="22" rx="3" stroke="#722A07" stroke-width="2.4"/>
+        <rect x="9" y="9" width="22" height="22" rx="3" stroke="#722A07" stroke-width="2.4" transform="rotate(45 20 20)"/>
+        <path d="M25.5 13.5a9 9 0 1 0 4.5 8 7 7 0 0 1-4.5-8z" fill="#722A07"/>
+      </svg>
+      <span><b>IAET</b><small>Islam &amp; End Times</small></span>
+    </a>
+    <nav class="nav">
+      <a class="nl" href="#now">Why now</a>
+      <a class="nl" href="#fitnah">Fitnah</a>
+      <a class="nl" href="#protect">Protection</a>
+      <a class="nl" href="#app">The App</a>
+      <a class="btn btn-p" href="#get">Get the App</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ SEVEN PILLARS NAV BAR ============ -->
+<nav class="pnav" aria-label="The Seven Pillars">
+  <a href="#pillar1">1 · End Times</a>
+  <a href="#pillar2">2 · Academy</a>
+  <a href="#pillar3">3 · Hijrah &amp; Self-Sufficiency</a>
+  <a href="#pillar4">4 · Islamic Treasure</a>
+  <a href="#pillar5">5 · Unity &amp; Community</a>
+  <a href="#pillar6">6 · Team Desk</a>
+  <a href="#pillar7">7 · Admin Studio</a>
+</nav>
+
+<!-- ============ HERO ============ -->
+<div class="hero" id="top">
+  <div class="arab-wm">الإسلام ونهاية الزمان</div>
+  <div class="wrap">
+    <span class="kicker rv in">بِسْمِ اللَّهِ · The Awareness Mission</span>
+    <h1 class="rv in">We are living in the <em>End Times</em>. Prepare with light — not fear.</h1>
+    <p class="lede rv in d1">
+      The Prophet <span style="color:var(--rust)">ﷺ</span> told his Ummah that Islam would return to being
+      <b>“strange”</b> in these final days, and that trials — <b>fitan</b> — would come like rolling waves.
+      <b>IAET (Islam &amp; End Times)</b> is an offline-first study companion that anchors your faith in
+      <b>verified, graded sources</b> and teaches you to check what you hear. Core study tools and personal journals work on your device; Google sign-in and an internet connection are required for shared published content and account features.
+    </p>
+    <div class="cta-row rv in d2">
+      <a class="gpbadge" href="#get" onclick="goPlay(event)" role="button" aria-label="Get IAET on Google Play"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.474 1.474 0 0 0-.946-.179l11.04 10.973zm0 3.423l-11.1 10.975c.295.036.6-.02.935-.193l13.386-7.55-3.221-3.232z"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></a>
+      <a class="btn btn-g btn-xl" href="#app">See what’s inside ↓</a>
+    </div>
+    <div class="chips rv in d3">
+      <span class="chip"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Every hadith graded &amp; cited</span>
+      <span class="chip"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Offline-first · Google sign-in for shared features</span>
+      <span class="chip"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>No date-setting · no unverified content</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ SEVEN PILLARS QUICK-NAV ============ -->
+<section id="pillars" style="padding:30px 0 6px">
+  <div class="wrap">
+    <div class="sec-head rv in" style="margin-bottom:16px">
+      <span class="kicker">Everything, organised</span>
+      <h2 style="font-size:1.6rem">The Seven Pillars</h2>
+      <p style="font-size:.95rem">Every module of IAET lives under one of seven pillars — tap one to explore it in the app.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:11px">
+      <a class="rv in" href="#pillar1" style="text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;border-top:4px solid #722A07"><b style="font-family:var(--serif);color:#722A07;font-size:.95rem">1 · END TIMES</b><p style="font-size:.78rem;color:#4a3620;margin-top:5px">Research &amp; Evidence · 9 modules</p></a>
+      <a class="rv in d1" href="#pillar2" style="text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;border-top:4px solid #722A07"><b style="font-family:var(--serif);color:#722A07;font-size:.95rem">2 · ACADEMY</b><p style="font-size:.78rem;color:#4a3620;margin-top:5px">Learn &amp; Share · 3 modules</p></a>
+      <a class="rv in" href="#pillar3" style="text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;border-top:4px solid #722A07"><b style="font-family:var(--serif);color:#722A07;font-size:.95rem">3 · HIJRAH</b><p style="font-size:.78rem;color:#4a3620;margin-top:5px">Self-Sufficiency · 3 modules</p></a>
+      <a class="rv in d1" href="#pillar4" style="text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;border-top:4px solid #722A07"><b style="font-family:var(--serif);color:#722A07;font-size:.95rem">4 · TREASURE</b><p style="font-size:.78rem;color:#4a3620;margin-top:5px">Explore &amp; Experience · 5 modules</p></a>
+      <a class="rv in" href="#pillar5" style="text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;border-top:4px solid #722A07"><b style="font-family:var(--serif);color:#722A07;font-size:.95rem">5 · UNITY</b><p style="font-size:.78rem;color:#4a3620;margin-top:5px">Community · 2 modules</p></a>
+      <a class="rv in d1" href="#pillar6" style="text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;border-top:4px solid #722A07"><b style="font-family:var(--serif);color:#722A07;font-size:.95rem">6 · TEAM DESK</b><p style="font-size:.78rem;color:#4a3620;margin-top:5px">With you &amp; for you</p></a>
+      <a class="rv in" href="#pillar7" style="text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;border-top:4px solid #722A07"><b style="font-family:var(--serif);color:#722A07;font-size:.95rem">7 · ADMIN STUDIO</b><p style="font-size:.78rem;color:#4a3620;margin-top:5px">Owner console · CMS &amp; broadcasts</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE: signs already upon us ============ -->
+<div class="mq" aria-label="Signs already upon us">
+  <div class="label">Already upon us ·</div>
+  <div class="mq-track" id="mqtrack">
+    <span><i>✦</i>“Time has become short”</span>
+    <span><i>✦</i>“Trust was handed to untrustworthy people”</span>
+    <span><i>✦</i>“The killing of souls became abundant”</span>
+    <span><i>✦</i>“Wealth became widespread”</span>
+    <span><i>✦</i>“Knowledge is being taken away, and sin increases”</span>
+    <span><i>✦</i>Islam began as something strange — and is returning as such</span>
+    <span style="font-size:.76rem;opacity:.75;align-self:center">— one continuous report, Ṣaḥīḥ Muslim 2951 (Ibn Masʿūd) · ṣaḥīḥ</span>
+  </div>
+</div>
+
+<!-- ============ WHY NOW ============ -->
+<section id="now">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Our awareness mission</span>
+      <h2>Why IAET exists</h2>
+      <p style="font-size:.95rem;max-width:56ch">The IAET Awareness Mission is simple: <b>replace fear with verified knowledge</b>. Millions are being misled about the end times — by fake hadith, date-setters and rage-bait. We publish only what is sourced and graded, teach you to verify claims yourself, and hand you the authentic protection (duʿā, adhkār, character) — so you can prepare your heart and your family with calm, not panic.</p>
+      <p>No fear-mongering, no calendars. Just what the Prophet <span style="color:var(--rust)">ﷺ</span> said, word for word, from the two most authentic collections.</p>
+    </div>
+    <div class="grid3">
+      <div class="hadith rv">
+        <div class="q">The Hour will not come until time has become short, and a year will pass in which a person finds no increase in his faith.”</div>
+        <div class="src"><span class="grade g-s">ṢAĪḤ</span> al-Bukhārī 3286 · Muslim 2951 · <b>muttafaq ʿalayh</b></div>
+      </div>
+      <div class="hadith rv d1">
+        <div class="q">“Islam began as something strange, and it will return to being strange as it began — so good luck to the strangers (ghurabāʾ).”</div>
+        <div class="src"><span class="grade g-s">ṢAḤĪḤ</span> Muslim 145 · al-Tirmidhī 2629</div>
+      </div>
+      <div class="hadith rv d2">
+        <div class="q">“Verily, knowledge is being taken away, and sin is increasing, and fitan are occurring, until people say: ‘Yesterday there were people who knew; now we know nothing.’”</div>
+        <div class="src"><span class="grade g-s">ṢAĪḤ</span> al-Bukhārī 100</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="6" width="12" height="12"/><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)"/></svg>
+</div>
+
+<!-- ============ FITNAH ============ -->
+<section id="fitnah">
+  <div class="wrap">
+    <div class="band rv">
+      <span class="kicker">The word you need to know</span>
+      <h2>What is a <span style="color:var(--sand)">fitnah</span>?</h2>
+      <p class="def">
+        <b>Fitna (فِتنَة)</b> — trial, test, upheaval. In the Prophetic tradition it names this era of
+        trials that comes before the Hour: waves that test your certainty, your patience, your tongue.
+        They come as <b>misinformation</b>, as <b>doubt</b>, as <b>anger</b>, as <b>lust</b>, as <b>wealth</b>.
+        The Qur’an gives you the one tool that answers all of them — and it is a command, not a suggestion:
+      </p>
+      <div class="ayah">
+        <div class="ar">يَا أَيُّهَا الَّذِينَ آمَنُوا إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا</div>
+        <div class="en"><b>“O you who believe! If a wrongdoer comes to you with a news [report], verify it (tabayyunū)…”</b><br>
+        — Sūrah al-Ḥujurāt 49:6.<br>
+        One verse, the constitution of every media age. IAET builds its whole Reality-Check module around this standard:
+        <b>verify before you react — to a video, a claim, a panic, even a hadith.</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROTECTION ============ -->
+<section id="protect">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">The shield, in four parts</span>
+      <h2>How a believer protects himself</h2>
+      <p>Preparation in the End Times is not paranoia — it is the sunnah. Every pillar below comes straight from the Qur’an and ṣaḥīḥ hadith.</p>
+    </div>
+    <div class="grid4">
+      <div class="card pillar rv">
+        <div class="num">١</div>
+        <div class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+        <h3>Recite al-Kahf</h3>
+        <p>“Whoever recites it [on Friday] will have light between the two Fridays.” The first ten verses protect from the Dajjāl.</p>
+        <span class="cite">Muslim 809 · 2937</span>
+      </div>
+      <div class="card pillar rv d1">
+        <div class="num">٢</div>
+        <div class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></div>
+        <h3>Arm with dua</h3>
+        <p>From the tashahhud refuge against the Dajjāl to the words of Khawlah — authentic protection duas, memorized and lived.</p>
+        <span class="cite">Bukhārī 1377 · Muslim 588</span>
+      </div>
+      <div class="card pillar rv d2">
+        <div class="num">٣</div>
+        <div class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>Verify, then act</h3>
+        <p>“Tie up your camel, then place your trust in Allah.” Tawakkul never cancels the camel: check the source, then put your trust in Allah.</p>
+        <span class="cite">al-Tirmidhī 2517 · 49:6</span>
+      </div>
+      <div class="card pillar rv d3">
+        <div class="num">٤</div>
+        <div class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Guard the bond</h3>
+        <p>Fitna breaks the ties between believers first. No takfīr, no sect-labels, no date-setting — unity is part of the shield.</p>
+        <span class="cite">Qur’an 49:13</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="6" width="12" height="12"/><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)"/></svg>
+</div>
+
+<!-- ============ THE APP ============ -->
+<section id="app">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Offline-first · shared features use Google services</span>
+      <h2>What’s inside the IAET App</h2>
+      <p>IAET is organised under <b>seven pillars</b>. Many study and personal-planning tools work offline on your device. Google sign-in and an internet connection are used for shared published editorial content. Personal journals and plans are stored locally in the current build.</p>
+    </div>
+    <div class="grid3" style="display:grid;grid-template-columns:repeat(2,1fr)">
+      <div id="pillar1" style="grid-column:1/-1;margin:8px 0 2px;padding:11px 15px;border-left:4px solid #722A07;background:rgba(114,42,7,.06);border-radius:12px"><b style="font-family:var(--serif);font-size:1.02rem;color:#722A07">Pillar 1 · END TIMES</b> &nbsp;<span style="font-size:.8rem;color:#6C3C0C">Research &amp; Evidence — 9 modules</span></div>
+      <div class="mod rv"><div class="n">1</div><div><b>📖 End Time Ḥadīths &amp; Verses</b><p>The complete sourcebook — the Qurʾān verse compilation (101 passages · 718 verses, Arabic + Saheeh International), 880+ graded narrations from the six canonical collections, and the <b>six-source Shiʿi corpus (123 entries)</b> across thirteen topics: the ten signs, minor signs, Yajūj &amp; Mājūj, the Dajjāl, the Mahdī, the descent of ʿĪsā, al-Malḥamah, fitan and the protection duʿās — each card with its collection, number, grading or authenticity note, and a “verify at source” link.</p></div></div>
+      <div class="mod rv d1"><div class="n">2</div><div><b>🌍 Islamic World Affairs</b><p>Daily verified briefings — news with the source named and linked, photos and video, on the 49:6 standard. Awareness without rumour.</p></div></div>
+      <div class="mod rv"><div class="n">3</div><div><b>🌅 Signs of the Hour</b><p>Twenty-three signs, sorted minor / major / occurred / disputed, each with collection, number, grade and scholar commentary.</p></div></div>
+      <div class="mod rv d1"><div class="n">4</div><div><b>🔎 Ask the Sourcebook</b><p>One search across every verified text — ḥadīth collections, Qurʾān verses, signs and verdicts — filterable by collection and grade.</p></div></div>
+      <div class="mod rv"><div class="n">5</div><div><b>⏳ Timeline Builder</b><p>Prophecy vs. history vs. speculation, side by side — with an honest “disputed” lane for what scholars themselves differ on.</p></div></div>
+      <div class="mod rv d1"><div class="n">6</div><div><b>🕌 Kahf Shield</b><p>The 10 āyāt of Sūrah al-Kahf, verbatim (verified Uthmānī text), with 4 reciters, tajwīd focus points, spaced repetition &amp; Friday reminders.</p></div></div>
+      <div class="mod rv"><div class="n">7</div><div><b>🎬 Fitna Reality Check</b><p>Media-literacy lessons on deepfakes, propaganda and manipulation — built on the 49:6 verification standard, with a self-score.</p></div></div>
+      <div class="mod rv d1"><div class="n">8</div><div><b>🧭 Fitna Compass</b><p>A daily lesson on one trial — doubt, misinformation, rage, wealth — from Kitāb al-Fitan of al-Bukhārī &amp; Muslim and Ibn Kathīr’s al-Nihāyah.</p></div></div>
+      <div class="mod rv"><div class="n">9</div><div><b>🔍 Fabrication Detector</b><p>Paste any viral end-times claim — get a verdict: authentic, weak, misattributed, or fabricated — with the sources behind it.</p></div></div>
+      <div id="pillar2" style="grid-column:1/-1;margin:8px 0 2px;padding:11px 15px;border-left:4px solid #722A07;background:rgba(114,42,7,.06);border-radius:12px"><b style="font-family:var(--serif);font-size:1.02rem;color:#722A07">Pillar 2 · ACADEMY</b> &nbsp;<span style="font-size:.8rem;color:#6C3C0C">Learn &amp; Share — 3 modules</span></div>
+      <div class="mod rv"><div class="n">10</div><div><b>📚 Resource &amp; Library</b><p>The Academy’s reading room — the team library, plus two owner-managed study shelves: <b>🕌 Islamic Materials</b> (ʿaqīdah, fiqh, sīrah, Arabic) and <b>🏡 HomeSchooling Materials</b> (curricula, lesson plans, science &amp; maths with an Islamic compass). The local reading room and on-device document vault are available for personal study. Shared owner-managed file uploads are not enabled yet; files added in the current build stay on that device.</p></div></div>
+      <div class="mod rv d1"><div class="n">11</div><div><b>🛡 Dua &amp; Aḏkār Armor</b><p>Ten authentic protection duas with Arabic, transliteration, meaning — and a mandatory grade (Ṣaḥīḥ/Ḥasan) on every single one.</p></div></div>
+      <div class="mod rv"><div class="n">12</div><div><b>🎓 Courses &amp; Quizzes</b><p>Structured lessons from the IAET team — sourced notes, videos, and graded quizzes.</p></div></div>
+      <div id="pillar3" style="grid-column:1/-1;margin:8px 0 2px;padding:11px 15px;border-left:4px solid #722A07;background:rgba(114,42,7,.06);border-radius:12px"><b style="font-family:var(--serif);font-size:1.02rem;color:#722A07">Pillar 3 · HIJRAH &amp; SELF-SUFFICIENCY</b> &nbsp;<span style="font-size:.8rem;color:#6C3C0C">Preparedness — 3 modules</span></div>
+      <div class="mod rv"><div class="n">13</div><div><b>⛰ Sustainable Off-Grid Hijrah</b><p>Why hijrah in the end times is about safety from fitna — practical off-grid living: steps, tips and checklists, plus a <b>Networking Forum</b> to share real experience.</p></div></div>
+      <div class="mod rv d1"><div class="n">14</div><div><b>🌱 Step-By-Step Guidance Towards Sustainable Living</b><p>A growing shelf maintained by the owner through the built-in <b>Admin Studio</b>: documents, texts and articles that walk you, step by step, towards settling in an off-grid community — learning &amp; research, land and water, power, food and soil, practical skills, building and community life. Guides are organised step by step for on-device reading. Shared document uploads and server-side publishing for this shelf are not enabled yet; locally added files remain on the device.</p></div></div>
+      <div class="mod rv"><div class="n">15</div><div><b>👪 Family Armor</b><p>Age-based lessons for children and teens, parent guides, a 12-week family ḥalaqa plan and a printable Digital Covenant.</p></div></div>
+      <div id="pillar4" style="grid-column:1/-1;margin:8px 0 2px;padding:11px 15px;border-left:4px solid #722A07;background:rgba(114,42,7,.06);border-radius:12px"><b style="font-family:var(--serif);font-size:1.02rem;color:#722A07">Pillar 4 · ISLAMIC TREASURE</b> &nbsp;<span style="font-size:.8rem;color:#6C3C0C">Explore &amp; Experience — 5 modules</span></div>
+      <div class="mod rv d1"><div class="n">16</div><div><b>🕌 Prayer Times &amp; Adhan</b><p>Accurate salah times for your country or GPS — with Gregorian &amp; Hijri calendars, the four madhhab options for ʿAsr, Qibla bearing, and a short adhan when each prayer begins.</p></div></div>
+      <div class="mod rv"><div class="n">17</div><div><b>🌅🌙 Morning &amp; Evening Adhkār</b><p>The complete daily liturgy — all 24 adhkār of the compilation, each with its <b>Arabic</b>, English transliteration, English meaning and the <b>hadith that supports it</b> (Bukhārī, Muslim, Abū Dāwūd…), with a “verify at source” link, a daily progress tracker, and an honest section for the widely-recited adhkār whose grading scholars dispute.</p></div></div>
+      <div class="mod rv d1"><div class="n">18</div><div><b>📜 Islamic History — Daily</b><p>This day on the Hijri calendar: verified incidents from Ādam (AS) to Ḥasan (RA), broadcast daily with a notification.</p></div></div>
+      <div class="mod rv"><div class="n">19</div><div><b>❤️ Iman Stability Tracker</b><p>A private journal for the highs and lows of faith. Check in honestly; get calm, sourced responses — never shame.</p></div></div>
+      <div class="mod rv d1"><div class="n">20</div><div><b>🐪 Rizq &amp; Resilience Hub</b><p>Safety-buffer planner, debt-free plans, riba-free money habits and emergency checklists — “tie your camel” in practice.</p></div></div>
+      <div id="pillar5" style="grid-column:1/-1;margin:8px 0 2px;padding:11px 15px;border-left:4px solid #722A07;background:rgba(114,42,7,.06);border-radius:12px"><b style="font-family:var(--serif);font-size:1.02rem;color:#722A07">Pillar 5 · UNITY &amp; COMMUNITY</b> &nbsp;<span style="font-size:.8rem;color:#6C3C0C">One ummah, one rope — 2 modules</span></div>
+      <div class="mod rv"><div class="n">21</div><div><b>🤝 Unity &amp; Community</b><p>A fitna-proof brotherhood space: common ground, shared covenants, and guardrails that keep arguments from becoming battles.</p></div></div>
+      <div class="mod rv d1"><div class="n">22</div><div><b>🫶 Connect to Like-Minded People</b><p>A planned subscriber community for End Times, Hijrah, Sustainable Living and off-grid experiences. Forum sync, live presence and direct chat are not available in the current build; do not use this page to imply that community posts are already shared or moderated online.</p></div></div>
+      <div id="pillar6" style="grid-column:1/-1;margin:8px 0 2px;padding:11px 15px;border-left:4px solid #722A07;background:rgba(114,42,7,.06);border-radius:12px"><b style="font-family:var(--serif);font-size:1.02rem;color:#722A07">Pillar 6 · TEAM DESK</b> &nbsp;<span style="font-size:.8rem;color:#6C3C0C">With you &amp; for you</span></div>
+      <div class="mod rv"><div class="n">23</div><div><b>💬 Ask the Team &amp; Team Desk</b><p>Published announcements and selected editorial content can be read by signed-in users. User-submitted questions and shared team replies are not yet available as a server-synced service.</p></div></div>
+      <div id="pillar7" style="grid-column:1/-1;margin:8px 0 2px;padding:11px 15px;border-left:4px solid #722A07;background:rgba(114,42,7,.06);border-radius:12px"><b style="font-family:var(--serif);font-size:1.02rem;color:#722A07">Pillar 7 · ADMIN STUDIO</b> &nbsp;<span style="font-size:.8rem;color:#6C3C0C">Owner console</span></div>
+      <div class="mod rv d1"><div class="n">24</div><div><b>🛠 Admin Studio</b><p>The current owner workflow supports publishing selected shared editorial text through Firestore. Admin functions for subscriptions, user management, online moderation, notifications, analytics and editing every module are not yet production-ready.</p></div></div>
+      <div class="mod rv"><div class="n">25</div><div><b>📢 Owner Broadcasts &amp; Admin Dashboard</b><p>Published owner announcements can appear as shared content for signed-in readers. Push notifications and user-traffic analytics are not enabled in the current production setup.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOWNLOAD ============ -->
+<section id="get" style="padding-top:20px">
+  <div class="wrap">
+    <div class="dl rv">
+      <span class="kicker" style="justify-content:center;display:inline-flex">Google Play release in preparation</span>
+      <h2>Get the IAET app.</h2>
+      <p class="sub">The Android app is being prepared for Google Play. The Play listing and subscription service are not live yet. This page will be updated with the official listing link after publication.
+      The Ummah’s last era deserves a fortress with no weak walls.</p>
+      <!-- ═══ STEP: after the Play listing is live, paste its URL into PLAY_STORE_URL in the script near the bottom of this file ═══ -->
+      <a class="gpbadge" href="#get" onclick="goPlay(event)" role="button" aria-label="Get IAET on Google Play"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.474 1.474 0 0 0-.946-.179l11.04 10.973zm0 3.423l-11.1 10.975c.295.036.6-.02.935-.193l13.386-7.55-3.221-3.232z"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></a>
+      <div id="playNote" class="note" style="display:none">⏳ The Play Store listing goes live at launch — this button opens it automatically the moment the app is published. Meanwhile, everything on this page already shows you what IAET is.</div>
+      <div class="steps">
+        <div class="step"><div class="snum">1</div><b>Open Google Play</b>Search “IAET — Islam &amp; End Times” (or tap the badge once the listing is live).</div>
+        <div class="step"><div class="snum">2</div><b>Install &amp; open</b>Install from the official Play listing when it becomes available. Many study tools work offline; shared content and sign-in require internet.</div>
+        <div class="step"><div class="snum">3</div><b>Sign in &amp; begin</b>Google sign-in is required for account and shared-content features. Many study and personal tools are available without a network connection.</div>
+      </div>
+      <div class="perks">
+        <span class="chip">Free to start</span>
+        <span class="chip">No ads</span>
+        <span class="chip">Works offline</span>
+        <span class="chip">Personal journals and plans stay on your device</span>
+        <span class="chip">Optional Premium via Play</span>
+      </div>
+      <div class="sharebox">
+        <div class="share-qr">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges" role="img" aria-label="QR code — opens islamandendtimes.com"><rect width="100%" height="100%" fill="#F6EFE3"/><path d="M2 2h7v1h-7zM12 2h3v1h-3zM16 2h1v1h-1zM20 2h2v1h-2zM24 2h7v1h-7zM2 3h1v1h-1zM8 3h1v1h-1zM11 3h1v1h-1zM18 3h3v1h-3zM22 3h1v1h-1zM24 3h1v1h-1zM30 3h1v1h-1zM2 4h1v1h-1zM4 4h3v1h-3zM8 4h1v1h-1zM13 4h2v1h-2zM16 4h2v1h-2zM19 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM26 4h3v1h-3zM30 4h1v1h-1zM2 5h1v1h-1zM4 5h3v1h-3zM8 5h1v1h-1zM11 5h1v1h-1zM13 5h1v1h-1zM15 5h1v1h-1zM18 5h1v1h-1zM20 5h1v1h-1zM24 5h1v1h-1zM26 5h3v1h-3zM30 5h1v1h-1zM2 6h1v1h-1zM4 6h3v1h-3zM8 6h1v1h-1zM12 6h3v1h-3zM24 6h1v1h-1zM26 6h3v1h-3zM30 6h1v1h-1zM2 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM13 7h2v1h-2zM17 7h3v1h-3zM21 7h1v1h-1zM24 7h1v1h-1zM30 7h1v1h-1zM2 8h7v1h-7zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM24 8h7v1h-7zM15 9h1v1h-1zM17 9h4v1h-4zM2 10h1v1h-1zM5 10h1v1h-1zM7 10h2v1h-2zM10 10h1v1h-1zM12 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h2v1h-2zM23 10h1v1h-1zM25 10h1v1h-1zM2 11h1v1h-1zM10 11h1v1h-1zM13 11h1v1h-1zM15 11h1v1h-1zM17 11h2v1h-2zM22 11h3v1h-3zM27 11h1v1h-1zM30 11h1v1h-1zM2 12h1v1h-1zM4 12h3v1h-3zM8 12h1v1h-1zM10 12h3v1h-3zM14 12h4v1h-4zM19 12h1v1h-1zM21 12h9v1h-9zM2 13h1v1h-1zM4 13h3v1h-3zM10 13h3v1h-3zM15 13h1v1h-1zM18 13h1v1h-1zM21 13h1v1h-1zM28 13h2v1h-2zM5 14h4v1h-4zM13 14h1v1h-1zM16 14h2v1h-2zM19 14h1v1h-1zM23 14h2v1h-2zM27 14h1v1h-1zM29 14h2v1h-2zM2 15h1v1h-1zM7 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM15 15h5v1h-5zM21 15h3v1h-3zM2 16h1v1h-1zM4 16h1v1h-1zM6 16h4v1h-4zM12 16h2v1h-2zM15 16h2v1h-2zM20 16h1v1h-1zM24 16h7v1h-7zM2 17h6v1h-6zM11 17h2v1h-2zM14 17h1v1h-1zM17 17h1v1h-1zM19 17h4v1h-4zM26 17h2v1h-2zM29 17h1v1h-1zM2 18h3v1h-3zM6 18h1v1h-1zM8 18h1v1h-1zM10 18h1v1h-1zM12 18h4v1h-4zM19 18h1v1h-1zM21 18h3v1h-3zM29 18h1v1h-1zM3 19h1v1h-1zM5 19h1v1h-1zM10 19h1v1h-1zM12 19h1v1h-1zM15 19h5v1h-5zM23 19h3v1h-3zM27 19h1v1h-1zM30 19h1v1h-1zM2 20h1v1h-1zM5 20h4v1h-4zM11 20h1v1h-1zM16 20h4v1h-4zM22 20h2v1h-2zM25 20h1v1h-1zM29 20h2v1h-2zM4 21h1v1h-1zM10 21h1v1h-1zM13 21h1v1h-1zM16 21h1v1h-1zM19 21h5v1h-5zM25 21h1v1h-1zM29 21h2v1h-2zM2 22h1v1h-1zM5 22h2v1h-2zM8 22h1v1h-1zM11 22h1v1h-1zM13 22h1v1h-1zM17 22h1v1h-1zM21 22h6v1h-6zM28 22h1v1h-1zM10 23h2v1h-2zM13 23h2v1h-2zM16 23h2v1h-2zM21 23h2v1h-2zM26 23h1v1h-1zM28 23h3v1h-3zM2 24h7v1h-7zM11 24h1v1h-1zM18 24h1v1h-1zM22 24h1v1h-1zM24 24h1v1h-1zM26 24h1v1h-1zM29 24h1v1h-1zM2 25h1v1h-1zM8 25h1v1h-1zM10 25h3v1h-3zM14 25h1v1h-1zM16 25h2v1h-2zM20 25h1v1h-1zM22 25h1v1h-1zM26 25h3v1h-3zM2 26h1v1h-1zM4 26h3v1h-3zM8 26h1v1h-1zM12 26h1v1h-1zM18 26h3v1h-3zM22 26h5v1h-5zM29 26h1v1h-1zM2 27h1v1h-1zM4 27h3v1h-3zM8 27h1v1h-1zM10 27h3v1h-3zM15 27h1v1h-1zM17 27h1v1h-1zM21 27h1v1h-1zM24 27h1v1h-1zM26 27h3v1h-3zM30 27h1v1h-1zM2 28h1v1h-1zM4 28h3v1h-3zM8 28h1v1h-1zM11 28h1v1h-1zM15 28h4v1h-4zM21 28h1v1h-1zM26 28h3v1h-3zM30 28h1v1h-1zM2 29h1v1h-1zM8 29h1v1h-1zM13 29h1v1h-1zM15 29h1v1h-1zM18 29h5v1h-5zM29 29h1v1h-1zM2 30h7v1h-7zM10 30h1v1h-1zM12 30h1v1h-1zM15 30h1v1h-1zM17 30h1v1h-1zM20 30h1v1h-1zM22 30h1v1h-1zM27 30h1v1h-1zM29 30h1v1h-1z" fill="#291602"/></svg>
+          <b>Scan to open IAET</b>
+          <p>Opens WhatsApp with a gentle, pre-written invitation. Scan with any phone camera — it opens <b>islamandendtimes.com</b> instantly.</p>
+        </div>
+        <div class="share-links">
+          <b>Share IAET — a gentle invitation</b>
+          <p>“Assalamu alaykum. I have found IAET (Islam &amp; End Times) beneficial: a verified-sources companion with graded, verifiable narrations about the end times, prayer times and readiness — no fear-selling, no fabricated hadith. May it benefit you too.”</p>
+          <div class="sharebtns">
+            <a id="shWa" class="sbtn wa" target="_blank" rel="noopener">WhatsApp</a>
+            <a id="shTg" class="sbtn tg" target="_blank" rel="noopener">Telegram</a>
+            <a id="shCp" class="sbtn cp" href="#" onclick="siteCopyLink();return false;">Copy link</a>
+          </div>
+          <p class="note" style="margin-top:10px">The message opens pre-filled — you choose the recipient. Nothing is sent or tracked by this site.</p>
+        </div>
+      </div>
+      <p class="note" style="margin-top:18px">*Qurʾān recitation and the adhan stream from public, no-ads sources; prayer times, the Hijri calendar, Islamic history, the library and every other module work fully offline.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+
+    </div>
+</section>
+<section id="premium" class="mod rv d1" style="margin-top:26px">
+    <span class="kicker">Simple pricing</span>
+    <h2 style="font-size:1.6rem">Free forever — five Premium modules</h2>
+    <p style="font-size:.95rem">Almost everything in IAET is free for everyone: the entire end-times sourcebook (1,098+ graded cards incl. the Shiʿi corpus), Academy courses &amp; quizzes, flashcards with your own decks &amp; exam mode, bookmarks &amp; private notes, all 24 adhkār, prayer times &amp; Qibla, daily Islamic history, the Hijrah planner, journal, family profiles and the 250 MB document vault. Sacred knowledge is never behind a paywall.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:14px">
+      <div style="background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;border-top:4px solid #6C3C0C">
+        <b style="font-family:var(--serif);color:#722A07;font-size:1.05rem">Free — Seeker</b>
+        <p style="font-size:1.7rem;font-family:var(--serif);margin:6px 0;color:#291602">₹0</p>
+        <p style="font-size:.82rem;color:#4a3620;line-height:1.7">Everything except the five Premium modules — sourcebook, courses, quizzes, flashcards, adhkār, prayer times, Qibla, history, planners, journal pro, 5 family profiles, 250 MB vault</p>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;border-top:4px solid #722A07">
+        <b style="font-family:var(--serif);color:#722A07;font-size:1.05rem">Premium 🌟 subscription</b>
+        <p style="font-size:1.7rem;font-family:var(--serif);margin:6px 0;color:#291602">₹200/month <span style="font-size:.8rem;color:#4a3620">or ₹1,800/year</span></p>
+        <p style="font-size:.82rem;color:#4a3620;line-height:1.7">Unlocks the five Premium modules: <b>Islamic World Affairs</b> (daily verified briefing) · <b>Resource &amp; Library</b> · <b>Step-by-Step Guidance Towards Sustainable Living</b> · <b>Connect to Like-Minded People</b> · <b>Ask the Team</b> — plus the ★ supporter badge. Planned only; Play Billing is not available yet. Prices and availability will be confirmed on the Play listing.</p>
+      </div>
+    </div>
+    <p style="font-size:.85rem;color:#4a3620;margin-top:12px"><b>Subscription status:</b> Google Play Billing is not implemented or available yet. The intended India prices are ₹200 monthly and ₹1,800 annually, subject to Play setup and regional price review. Subscriptions are planned through Google Play only; web UPI payments and unlock codes are not part of the current release plan. 🤍 A Barakah access offer is planned; contact <a href="mailto:islamandendtimes@gmail.com">islamandendtimes@gmail.com</a> for questions.</p>
+  </section>
+  <section id="privacy" style="padding:26px 0 6px">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="kicker">Privacy</span>
+        <h2>Your data stays yours</h2>
+        <p style="font-size:.92rem;max-width:60ch">IAET is offline-first: personal journals, plans, bookmarks, notes and locally added documents stay on your device. Google Authentication and Firestore are used for sign-in and shared published editorial content. Firebase Storage uploads and Play subscriptions are not enabled yet. <a href="privacy-policy.html">Read our Privacy Policy →</a> <a href="terms-of-service.html">Read our Terms of Service →</a> For account-deletion requests or support, email <a href="mailto:islamandendtimes@gmail.com">islamandendtimes@gmail.com</a>.</p>
+      </div>
+    </div>
+  </section>
+  <footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="fl">
+        <h4>
+          <svg width="22" height="22" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect x="9" y="9" width="22" height="22" rx="3" stroke="#722A07" stroke-width="2.4"/>
+            <rect x="9" y="9" width="22" height="22" rx="3" stroke="#722A07" stroke-width="2.4" transform="rotate(45 20 20)"/>
+            <path d="M25.5 13.5a9 9 0 1 0 4.5 8 7 7 0 0 1-4.5-8z" fill="#722A07"/>
+          </svg>
+          IAET · Islam &amp; End Times
+        </h4>
+        <p>
+          An integrity-first companion: <b>no unverified content, no fabricated hadith, no date-setting,
+          no takfīr, no sectarianism.</b> Every narration carries its collection, number and grade
+          (Ṣaḥīḥ / Ḥasan / Daʿīf). IAET is an educational resource, not a fatwa service — for major rulings,
+          consult a qualified scholar.
+        </p>
+      </div>
+      <div class="fr">
+        <div class="ar">خَيْرًا لِلْغُرَبَاءِ</div>
+        <small>Good luck to the strangers</small>
+        <p style="margin-top:14px;font-size:.8rem;color:#4a3620">
+          Built with love for the Ummah, in the final stretch.<br>
+          <a href="#get" style="font-weight:700">⬇ Get the app on Google Play</a>
+        </p>
+      </div>
+    </div>
+    <div class="fineline">
+      <a href="privacy-policy.html" style="font-weight:700">Privacy Policy</a> · <a href="terms-of-service.html" style="font-weight:700">Terms of Service</a>
+      <span>© <span id="yr">2026</span> IAET · Islam &amp; End Times</span>
+      <span>“Tie your camel, then put your trust in Allah.” — al-Tirmidhī 2517 (Ḥasan)</span>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+/* ══════════════════════════════════════════════════════════════════
+   SET THIS ONCE YOUR PLAY STORE LISTING IS LIVE:
+   var PLAY_STORE_URL='https://play.google.com/store/apps/details?id=com.iaet.app';
+   Every Google Play button on this page opens that link automatically.
+   ══════════════════════════════════════════════════════════════════ */
+var PLAY_STORE_URL='';/* ← PASTE the play.google.com/store/apps/details?id=com.iaet.app URL here between the quotes on the day the listing is PUBLICLY live (before that it 404s for visitors) */
+function goPlay(ev){if(ev&&ev.preventDefault)ev.preventDefault();
+ if(PLAY_STORE_URL){window.location.href=PLAY_STORE_URL;return;}
+ var n=document.getElementById('playNote');if(n)n.style.display='block';
+}
+// year
+document.getElementById('yr').textContent=new Date().getFullYear();
+// duplicate marquee track for a seamless loop
+var mt=document.getElementById('mqtrack');
+if(mt){mt.innerHTML+=mt.innerHTML;}
+// share links + copy
+var SITE_MSG='Assalamu alaykum. I have found IAET (Islam & End Times) beneficial: a verified-sources companion with graded, verifiable narrations about the end times, prayer times and readiness — no fear-selling, no fabricated hadith. May it benefit you too.';
+var SITE_URL='';try{if(location.protocol.indexOf('http')===0)SITE_URL=location.href.split('#')[0];}catch(e){}
+var shWa=document.getElementById('shWa'),shTg=document.getElementById('shTg');
+if(shWa)shWa.href='https://wa.me/?text='+encodeURIComponent(SITE_MSG+(SITE_URL?' — '+SITE_URL:''));
+if(shTg)shTg.href=SITE_URL?('https://t.me/share/url?url='+encodeURIComponent(SITE_URL)+'&text='+encodeURIComponent(SITE_MSG)):('https://t.me/share/url?url=&text='+encodeURIComponent(SITE_MSG));
+function siteCopyLink(){var t=SITE_URL||SITE_MSG;if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){var el=document.getElementById('shCp');if(el)el.textContent='Copied ✓';setTimeout(function(){if(el)el.textContent='Copy link';},1600);},function(){});}}
+// scroll reveal
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+</script>
+</body>
+</html>
